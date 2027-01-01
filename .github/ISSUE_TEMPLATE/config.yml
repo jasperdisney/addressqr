@@ -1,5 +1,5 @@
 blank_issues_enabled: true
 contact_links:
   - name: A fake code passes as genuine
-    url: https://github.com/jasperdisney/addressqr/security/advisories/new
+    url: https://github.com/ethereumux/addressqr/security/advisories/new
     about: Please report this in private, so that wallets can update first.

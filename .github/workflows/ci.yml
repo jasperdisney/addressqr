@@ -40,6 +40,6 @@ jobs:
           npm install "$RUNNER_TEMP"/*.tgz
           npx addressqr 0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045 --output code.png
           node --input-type=module --eval "
-            import { toSVG } from '@jasperdisney/addressqr';
+            import { toSVG } from '@ethereumux/addressqr';
             if (!toSVG('0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045').startsWith('<svg')) process.exit(1);
           "

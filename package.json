@@ -1,13 +1,13 @@
 {
-  "name": "@jasperdisney/addressqr",
+  "name": "@ethereumux/addressqr",
   "version": "0.1.0",
   "description": "QR codes for Ethereum and other EVM addresses that show the address itself",
   "keywords": ["qr", "qrcode", "qr-code", "ethereum", "evm", "address", "wallet", "svg", "png"],
-  "homepage": "https://github.com/jasperdisney/addressqr#readme",
-  "bugs": "https://github.com/jasperdisney/addressqr/issues",
+  "homepage": "https://github.com/ethereumux/addressqr#readme",
+  "bugs": "https://github.com/ethereumux/addressqr/issues",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jasperdisney/addressqr.git"
+    "url": "git+https://github.com/ethereumux/addressqr.git"
   },
   "license": "MIT",
   "author": "jasperdisney",

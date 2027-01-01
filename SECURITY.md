@@ -2,7 +2,7 @@
 
 ## Reporting a problem
 
-Please [report it in private](https://github.com/jasperdisney/addressqr/security/advisories/new), not in a public issue.
+Please [report it in private](https://github.com/ethereumux/addressqr/security/advisories/new), not in a public issue.
 
 These matter most:
 

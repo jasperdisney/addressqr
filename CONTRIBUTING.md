@@ -1,6 +1,6 @@
 # Contributing
 
-Reports of phones, wallet apps or printers that have trouble with a code are the most useful help right now. [Open an issue](https://github.com/jasperdisney/addressqr/issues/new/choose) and tell us which one.
+Reports of phones, wallet apps or printers that have trouble with a code are the most useful help right now. [Open an issue](https://github.com/ethereumux/addressqr/issues/new/choose) and tell us which one.
 
 ## Working on the code
 
