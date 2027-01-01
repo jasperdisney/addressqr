@@ -5,7 +5,7 @@
 
 QR codes for EVM addresses that show the address itself.
 
-<img src="assets/example.svg" width="300" alt="A QR code whose middle reads d8dA 6BF2, 7aA9 6045">
+<img src="https://raw.githubusercontent.com/jasperdisney/addressqr/main/assets/example.svg" width="300" alt="A QR code whose middle reads d8dA 6BF2, 7aA9 6045">
 
 Every QR code looks the same to a person. These show the first and last 8 characters, so you can see which address you are looking at before you scan it.
 
@@ -157,24 +157,24 @@ A genuine code only means that its letters are right. It does not say who owns t
 
 An address fills less than half of the QR code. Scanners ignore the rest, so those bits are free to choose. This library solves for the values that make the middle of the code spell out the address, then uses what is left to tidy up the pattern around it.
 
-[SPEC.md](SPEC.md) describes every step, so you can build the same picture in another language.
+[SPEC.md](https://github.com/jasperdisney/addressqr/blob/main/SPEC.md) describes every step, so you can build the same picture in another language.
 
 | File | What it does |
 | --- | --- |
-| [`address.ts`](src/address.ts), [`keccak.ts`](src/keccak.ts) | Check the address |
-| [`qr.ts`](src/qr.ts) | The parts of the QR standard that are needed |
-| [`font.ts`](src/font.ts), [`text.ts`](src/text.ts), [`geometry.ts`](src/geometry.ts) | Draw the letters and place them |
-| [`steer.ts`](src/steer.ts) | Find which bits change which squares |
-| [`pattern.ts`](src/pattern.ts) | Judge and draw the lines and dots |
-| [`encode.ts`](src/encode.ts) | Put it all together |
-| [`shapes.ts`](src/shapes.ts), [`style.ts`](src/style.ts), [`svg.ts`](src/svg.ts), [`raster.ts`](src/raster.ts), [`png.ts`](src/png.ts) | Draw the picture and write the files |
-| [`verify.ts`](src/verify.ts), [`photo.ts`](src/photo.ts) | Tell honest codes from fakes |
-| [`index.ts`](src/index.ts), [`cli.ts`](src/cli.ts) | What the package exports, and the terminal command |
+| [`address.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/address.ts), [`keccak.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/keccak.ts) | Check the address |
+| [`qr.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/qr.ts) | The parts of the QR standard that are needed |
+| [`font.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/font.ts), [`text.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/text.ts), [`geometry.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/geometry.ts) | Draw the letters and place them |
+| [`steer.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/steer.ts) | Find which bits change which squares |
+| [`pattern.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/pattern.ts) | Judge and draw the lines and dots |
+| [`encode.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/encode.ts) | Put it all together |
+| [`shapes.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/shapes.ts), [`style.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/style.ts), [`svg.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/svg.ts), [`raster.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/raster.ts), [`png.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/png.ts) | Draw the picture and write the files |
+| [`verify.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/verify.ts), [`photo.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/photo.ts) | Tell honest codes from fakes |
+| [`index.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/index.ts), [`cli.ts`](https://github.com/jasperdisney/addressqr/blob/main/src/cli.ts) | What the package exports, and the terminal command |
 
 ## Contributing
 
-Reports of phones, wallet apps and printers are very welcome. See [CONTRIBUTING.md](CONTRIBUTING.md), and [SECURITY.md](SECURITY.md) if you can make a fake pass as genuine.
+Reports of phones, wallet apps and printers are very welcome. See [CONTRIBUTING.md](https://github.com/jasperdisney/addressqr/blob/main/CONTRIBUTING.md), and [SECURITY.md](https://github.com/jasperdisney/addressqr/blob/main/SECURITY.md) if you can make a fake pass as genuine.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/jasperdisney/addressqr/blob/main/LICENSE)
