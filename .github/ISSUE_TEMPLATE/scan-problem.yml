@@ -1,0 +1,26 @@
+name: A code does not scan
+description: Tell us which phone or app has trouble, so that we can fix it.
+labels: [scanning]
+body:
+  - type: input
+    id: address
+    attributes:
+      label: Address
+      description: The address in the code. Use a made-up one if you prefer, as long as it has the same problem.
+      placeholder: 0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045
+    validations:
+      required: true
+  - type: input
+    id: scanner
+    attributes:
+      label: Phone and app
+      placeholder: Pixel 9, the camera app
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: Was it on a screen or on paper, and how big? A photo helps a lot.
+    validations:
+      required: true

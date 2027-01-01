@@ -1,0 +1,38 @@
+{
+  "name": "addressqr",
+  "version": "0.1.0",
+  "description": "QR codes for EVM addresses that show the address itself",
+  "keywords": ["qr", "qrcode", "qr-code", "ethereum", "evm", "address", "wallet", "svg", "png"],
+  "homepage": "https://github.com/jasperdisney/addressqr#readme",
+  "bugs": "https://github.com/jasperdisney/addressqr/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jasperdisney/addressqr.git"
+  },
+  "license": "MIT",
+  "author": "jasperdisney",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.ts",
+  "bin": { "addressqr": "dist/cli.js" },
+  "files": ["dist", "SPEC.md", "CHANGELOG.md"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc",
+    "test": "node --test \"test/*.test.ts\"",
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.0.0"
+  }
+}
