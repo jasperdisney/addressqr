@@ -14,7 +14,7 @@ A picture that shows the problem, and the address you passed in, are all we need
 
 ## What is not a security problem
 
-- Two different addresses with the same first and last 8 characters. Their codes show the same letters, and both are genuine. See [Safety](README.md#safety).
+- Two different addresses with the same first and last 8 characters. Their codes show the same letters, and both are genuine. See [the README](README.md#check-a-scanned-code).
 - `verify` says `'unknown'` for an honest code. It does that whenever it is not sure. If it happens with a clear photo, please open a normal issue.
 
 ## Supported versions

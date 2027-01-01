@@ -12,7 +12,17 @@ npm test
 npm run typecheck
 ```
 
-The table at the end of the [README](README.md#how-it-works) says what every file does.
+| File | What it does |
+| --- | --- |
+| [`address.ts`](src/address.ts), [`keccak.ts`](src/keccak.ts) | Check the address |
+| [`qr.ts`](src/qr.ts) | The parts of the QR standard that are needed |
+| [`font.ts`](src/font.ts), [`text.ts`](src/text.ts), [`geometry.ts`](src/geometry.ts) | Draw the letters and place them |
+| [`steer.ts`](src/steer.ts) | Find which bits change which squares |
+| [`pattern.ts`](src/pattern.ts) | Judge and draw the lines and dots |
+| [`encode.ts`](src/encode.ts) | Put it all together |
+| [`shapes.ts`](src/shapes.ts), [`style.ts`](src/style.ts), [`svg.ts`](src/svg.ts), [`raster.ts`](src/raster.ts), [`png.ts`](src/png.ts) | Draw the picture and write the files |
+| [`verify.ts`](src/verify.ts), [`photo.ts`](src/photo.ts) | Tell honest codes from fakes |
+| [`index.ts`](src/index.ts), [`cli.ts`](src/cli.ts) | What the package exports, and the terminal command |
 
 ## Rules
 
