@@ -1,5 +1,5 @@
 {
-  "name": "addressqr",
+  "name": "@jasperdisney/addressqr",
   "version": "0.1.0",
   "description": "QR codes for Ethereum and other EVM addresses that show the address itself",
   "keywords": ["qr", "qrcode", "qr-code", "ethereum", "evm", "address", "wallet", "svg", "png"],
@@ -23,6 +23,7 @@
   "types": "./dist/index.d.ts",
   "bin": { "addressqr": "dist/cli.js" },
   "files": ["dist", "SPEC.md", "CHANGELOG.md"],
+  "publishConfig": { "access": "public" },
   "engines": { "node": ">=22" },
   "scripts": {
     "build": "tsc -p tsconfig.build.json",

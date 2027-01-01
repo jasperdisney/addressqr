@@ -1,7 +1,7 @@
 # addressqr
 
 [![CI](https://github.com/jasperdisney/addressqr/actions/workflows/ci.yml/badge.svg)](https://github.com/jasperdisney/addressqr/actions/workflows/ci.yml)
-[![npm](https://img.shields.io/npm/v/addressqr)](https://www.npmjs.com/package/addressqr)
+[![npm](https://img.shields.io/npm/v/@jasperdisney/addressqr)](https://www.npmjs.com/package/@jasperdisney/addressqr)
 
 QR codes for Ethereum and other EVM addresses that show the address itself.
 
@@ -18,13 +18,13 @@ To a person, all QR codes look the same. These show the first and last 8 charact
 ## Install
 
 ```bash
-npm install addressqr
+npm install @jasperdisney/addressqr
 ```
 
 ## Use
 
 ```js
-import { toSVG, toPNG } from 'addressqr';
+import { toSVG, toPNG } from '@jasperdisney/addressqr';
 
 const address = '0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045';
 const svg = toSVG(address);       // a string
@@ -51,7 +51,7 @@ In React:
 In a terminal:
 
 ```bash
-npx addressqr 0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045 -o code.png
+npx @jasperdisney/addressqr 0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045 -o code.png
 ```
 
 Show it at 225 pixels or more, and keep the white margin. Scanners need both.
@@ -76,7 +76,7 @@ A bad address throws an `InvalidAddressError`. Its `reason` is `'checksum'` for 
 Anyone can draw a code that shows one address and contains another. But every address has only one correct picture, so a wallet can find out:
 
 ```js
-import { verify } from 'addressqr';
+import { verify } from '@jasperdisney/addressqr';
 
 const [code] = await new BarcodeDetector({ formats: ['qr_code'] }).detect(canvas);
 const { width, height } = canvas;

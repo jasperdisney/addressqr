@@ -37,9 +37,9 @@ jobs:
           npm pack --pack-destination "$RUNNER_TEMP"
           cd "$(mktemp -d)"
           npm init --yes > /dev/null
-          npm install "$RUNNER_TEMP"/addressqr-*.tgz
+          npm install "$RUNNER_TEMP"/*.tgz
           npx addressqr 0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045 --output code.png
           node --input-type=module --eval "
-            import { toSVG } from 'addressqr';
+            import { toSVG } from '@jasperdisney/addressqr';
             if (!toSVG('0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045').startsWith('<svg')) process.exit(1);
           "
