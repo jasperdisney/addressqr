@@ -1,4 +1,4 @@
-# addressqr specification, version 1
+# addressQR specification, version 1
 
 This document describes the picture precisely enough to reproduce it in any language. The code in `src` is the reference: where the two disagree, the code is right and this document has a bug.
 

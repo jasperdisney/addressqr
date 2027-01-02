@@ -1,11 +1,13 @@
-# addressqr
+# addressQR
 
 [![CI](https://github.com/ethereumux/addressqr/actions/workflows/ci.yml/badge.svg)](https://github.com/ethereumux/addressqr/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@ethereumux/addressqr)](https://www.npmjs.com/package/@ethereumux/addressqr)
 
 QR codes for Ethereum and other EVM addresses that show the address itself.
 
-<img src="https://raw.githubusercontent.com/ethereumux/addressqr/main/assets/example.svg" width="300" alt="A QR code whose middle reads d8dA 6BF2, 7aA9 6045">
+<a href="https://addressqr.pages.dev"><img src="https://raw.githubusercontent.com/ethereumux/addressqr/main/assets/example.svg" width="300" alt="A QR code whose middle reads d8dA 6BF2, 7aA9 6045"></a>
+
+**Try it with your address: [addressqr.pages.dev](https://addressqr.pages.dev)**
 
 To a person, all QR codes look the same. These show the first and last 8 characters, so you can see which address it is before you scan it.
 
